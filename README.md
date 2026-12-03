@@ -5397,8 +5397,8 @@ El video **About-the-Product** de **IoBuild** ha sido producido como una pieza a
 - **Nombre de archivo estandarizado:** `upc-pre-202620-1asi0572-16518-CcaritaTech-about-the-product-sprint-3.mp4`
 - **Duración total:** `02:45` (dentro del rango reglamentario de 1 a 3 minutos)
 - **Timing de inicio:** `00:00:00`
-- **URL en Microsoft Stream / Clipchamp:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202216827_upc_edu_pe/iobuild-about-the-product-sprint-3](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202216827_upc_edu_pe/iobuild-about-the-product-sprint-3) *(actualizar con el enlace final definitivo al subir el archivo `.mp4` de TB2)*
-- **URL en YouTube (incrustado en la Landing Page oficial):** *[INSERTAR URL FINAL DE YOUTUBE DE ABOUT-THE-PRODUCT TB2]* *(reproductor integrado en la sección "Conoce IoBuild en Acción" de [https://iobuild-iot.github.io/IoBuild-LandingPage/](https://iobuild-iot.github.io/IoBuild-LandingPage/))*
+- **URL en Microsoft Stream / Clipchamp:** *Pendiente de publicación*
+- **URL en YouTube:** *Pendiente de publicación*
 
 *Nota. Elaboración propia.*
 
@@ -5470,8 +5470,8 @@ El video **About-the-Team (Versión Final — TB2, Semana 15)** documenta de man
 - **Versión del entregable:** Versión Final — **TB2 (Sprint 3 / Semana 15)**
 - **Nombre de archivo estandarizado:** `upc-pre-202620-1asi0572-16518-CcaritaTech-about-the-team-sprint-3.mp4`
 - **Duración total:** `00:12:00` (`05:00` retrospectiva grupal + `07:00` intervenciones individuales de los 7 integrantes)
-- **URL en Microsoft Stream / Clipchamp:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202216827_upc_edu_pe/iobuild-about-the-team-sprint-3](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202216827_upc_edu_pe/iobuild-about-the-team-sprint-3) *(actualizar con el enlace final definitivo al subir el archivo `.mp4` de TB2)*
-- **URL en YouTube (incrustado en la Landing Page oficial):** *[INSERTAR URL FINAL DE YOUTUBE DE ABOUT-THE-TEAM TB2]*
+- **URL en Microsoft Stream / Clipchamp:** *Pendiente de publicación*
+- **URL en YouTube:** *Pendiente de publicación*
 
 *Nota. Elaboración propia.*
 
@@ -5547,15 +5547,15 @@ Este anexo centraliza los enlaces de los videos oficiales de sustentación y ent
 
 | Hito / Entregable | Nombre Estandarizado del Archivo | Enlace en Microsoft Stream / Clipchamp | Enlace en YouTube |
 | :--- | :--- | :--- | :--- |
-| **AV2 — Product Navigation (Sprint 2)** | `upc-pre-202620-1asi0572-16518-iobuild-productnavigation-sprint-2.mp4` | [Ver en Stream / Clipchamp](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202216827_upc_edu_pe/iobuild-productnavigation-sprint-2) | *[INSERTAR URL YOUTUBE AV2]* |
-| **AV2 — Validation Interviews (Sprint 2)** | `upc-pre-202620-1asi0572-16518-iobuild-validation-sprint-2.mp4` | [Ver en Stream / Clipchamp](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202216827_upc_edu_pe/iobuild-validation-sprint-2) | *[INSERTAR URL YOUTUBE AV2]* |
-| **AV2 — Video About-the-Product (Sprint 2)** | `upc-pre-202620-1asi0572-16518-iobuild-about-the-product-sprint-2.mp4` | [Ver en Stream / Clipchamp](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202216827_upc_edu_pe/iobuild-about-the-product-sprint-2) | *[Enlace YouTube AV2]* |
-| **AV2 — Video About-the-Team (Sprint 2)** | `upc-pre-202620-1asi0572-16518-iobuild-about-the-team-sprint-2.mp4` | [Ver en Stream / Clipchamp](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202216827_upc_edu_pe/iobuild-about-the-team-sprint-2) | *[INSERTAR URL YOUTUBE AV2]* |
-| **Exposición de Sustentación AV2 (Semana 12)** | `upc-pre-202620-1asi0572-16518-iobuild-expo-av2.mp4` | [Ver en Stream / Clipchamp](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202216827_upc_edu_pe/iobuild-exposition-av2) | *[INSERTAR URL YOUTUBE AV2]* |
-| **TB2 — Product Navigation Final (Sprint 3)** | `upc-pre-202620-1asi0572-16518-CcaritaTech-productnavigation-sprint-3.mp4` | *[INSERTAR URL STREAM TB2]* | *[INSERTAR URL YOUTUBE TB2]* |
-| **TB2 — Video About-the-Product Final (Sprint 3)** | `upc-pre-202620-1asi0572-16518-CcaritaTech-about-the-product-sprint-3.mp4` | *[INSERTAR URL STREAM TB2]* | *[INSERTAR URL YOUTUBE TB2]* |
-| **TB2 — Video About-the-Team Final (Sprint 3)** | `upc-pre-202620-1asi0572-16518-CcaritaTech-about-the-team-sprint-3.mp4` | *[INSERTAR URL STREAM TB2]* | *[INSERTAR URL YOUTUBE TB2]* |
-| **Exposición de Sustentación Final TB2 (Semana 15)** | `upc-pre-202620-1asi0572-16518-CcaritaTech-expo-tb2.mp4` | *[INSERTAR URL STREAM EXPOSICIÓN TB2]* | *[INSERTAR URL YOUTUBE EXPOSICIÓN TB2]* |
+| **AV2 — Product Navigation (Sprint 2)** | `upc-pre-202620-1asi0572-16518-iobuild-productnavigation-sprint-2.mp4` | [Ver en Stream / Clipchamp](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202216827_upc_edu_pe/iobuild-productnavigation-sprint-2) | *Pendiente de publicación* |
+| **AV2 — Validation Interviews (Sprint 2)** | `upc-pre-202620-1asi0572-16518-iobuild-validation-sprint-2.mp4` | [Ver en Stream / Clipchamp](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202216827_upc_edu_pe/iobuild-validation-sprint-2) | *Pendiente de publicación* |
+| **AV2 — Video About-the-Product (Sprint 2)** | `upc-pre-202620-1asi0572-16518-iobuild-about-the-product-sprint-2.mp4` | [Ver en Stream / Clipchamp](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202216827_upc_edu_pe/iobuild-about-the-product-sprint-2) | *Pendiente de publicación* |
+| **AV2 — Video About-the-Team (Sprint 2)** | `upc-pre-202620-1asi0572-16518-iobuild-about-the-team-sprint-2.mp4` | [Ver en Stream / Clipchamp](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202216827_upc_edu_pe/iobuild-about-the-team-sprint-2) | *Pendiente de publicación* |
+| **Exposición de Sustentación AV2 (Semana 12)** | `upc-pre-202620-1asi0572-16518-iobuild-expo-av2.mp4` | [Ver en Stream / Clipchamp](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202216827_upc_edu_pe/iobuild-exposition-av2) | *Pendiente de publicación* |
+| **TB2 — Product Navigation Final (Sprint 3)** | `upc-pre-202620-1asi0572-16518-CcaritaTech-productnavigation-sprint-3.mp4` | *Pendiente de publicación* | *Pendiente de publicación* |
+| **TB2 — Video About-the-Product Final (Sprint 3)** | `upc-pre-202620-1asi0572-16518-CcaritaTech-about-the-product-sprint-3.mp4` | *Pendiente de publicación* | *Pendiente de publicación* |
+| **TB2 — Video About-the-Team Final (Sprint 3)** | `upc-pre-202620-1asi0572-16518-CcaritaTech-about-the-team-sprint-3.mp4` | *Pendiente de publicación* | *Pendiente de publicación* |
+| **Exposición de Sustentación Final TB2 (Semana 15)** | `upc-pre-202620-1asi0572-16518-CcaritaTech-expo-tb2.mp4` | *Pendiente de publicación* | *Pendiente de publicación* |
 
 *Nota. Elaboración propia.*
 
