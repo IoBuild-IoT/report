@@ -5471,7 +5471,7 @@ El video **About-the-Team (Versión Final — TB2, Semana 15)** documenta de man
 - **Nombre de archivo estandarizado:** `upc-pre-202620-1asi0572-16518-CcaritaTech-about-the-team-sprint-3.mp4`
 - **Duración total:** `00:12:00` (`05:00` retrospectiva grupal + `07:00` intervenciones individuales de los 7 integrantes)
 - **URL en Microsoft Stream / Clipchamp:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202216827_upc_edu_pe/iobuild-about-the-team-sprint-3](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202216827_upc_edu_pe/iobuild-about-the-team-sprint-3) *(actualizar con el enlace final definitivo al subir el archivo `.mp4` de TB2)*
-- **URL en YouTube (incrustado en la Landing Page oficial):** *[INSERTAR URL FINAL DE YOUTUBE DE ABOUT-THE-TEAM TB2]*
+- **URL en YouTube (incrustado en la Landing Page oficial):** https://upcedupe-my.sharepoint.com/:v:/g/personal/u202216827_upc_edu_pe/iobuild-about-the-team-sprint-3
 
 *Nota. Elaboración propia.*
 
