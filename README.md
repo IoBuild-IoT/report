@@ -13,7 +13,7 @@
 
 <center>
 
-#### Startup: **IoBuild**
+#### Startup: **CcaritaTech**
 #### Product: **IoBuild**
 
 </center>
@@ -307,7 +307,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 
 ## 1.1. Startup Profile
 ### 1.1.1. Descripción de la Startup
-**IoBuild** es una startup tecnológica que nace con el propósito de democratizar y simplificar la integración del Internet de las Cosas (IoT) en el sector residencial y de la construcción. Diseñamos una **plataforma integral web y móvil** para el control y la gestión unificada de dispositivos IoT en condominios, abordando de manera cohesionada tanto los espacios comunes como los departamentos individuales.
+**CcaritaTech** es una startup tecnológica que nace con el propósito de democratizar y simplificar la integración del Internet de las Cosas (IoT) en el sector residencial y de la construcción. Diseñamos **IoBuild**, una **plataforma integral web y móvil** para el control y la gestión unificada de dispositivos IoT en condominios, abordando de manera cohesionada tanto los espacios comunes como los departamentos individuales.
 
 A diferencia de las complejas soluciones industriales o de domótica propietaria de alto costo, IoBuild se enfoca en una solución accesible, práctica y viable. En su alcance principal, nuestra plataforma centraliza el monitoreo de **condiciones ambientales (sensores de temperatura y humedad)** y el control automatizado de la **iluminación a través de actuadores (módulos de relé)**. Esto permite, por ejemplo, automatizar el encendido y apagado de luces en pasillos y zonas compartidas de un condominio según horarios o niveles ambientales, así como brindar a cada residente el control remoto y personalizado del confort lumínico y térmico de su propio departamento desde su smartphone o navegador web.
 
@@ -4857,7 +4857,7 @@ En el **Sprint 3** se alcanzó la versión final operativa de todos los producto
   <p><em>Figura 6.2.3.2: Control interactivo de dispositivos IoT conectados (SmartLight, AirConditioner y EdgeNode) con confirmación de estado en tiempo real.</em></p>
 </div>
 
-- **Video de demostración de ejecución y navegación final (Sprint 3 / TB2):** `upc-pre-202620-1asi0572-16518-iobuild-productnavigation-sprint-3.mp4` — Enlace en Microsoft Stream / Clipchamp registrado en el [Anexo C](#anexo-c-videos-de-exposiciones-y-entregables-audiovisuales-del-proyecto).
+- **Video de demostración de ejecución y navegación final (Sprint 3 / TB2):** `upc-pre-202620-1asi0572-16518-CcaritaTech-productnavigation-sprint-3.mp4` — Enlace en Microsoft Stream / Clipchamp registrado en el [Anexo C](#anexo-c-videos-de-exposiciones-y-entregables-audiovisuales-del-proyecto).
 
 *Nota. Elaboración propia.*
 
@@ -5186,7 +5186,7 @@ A continuación, se presenta la evaluación sistemática de la **Landing Page** 
 | **Curso:** | Desarrollo de Soluciones IoT (`1ASI0572`) |
 | **Sección:** | `16518` |
 | **Profesores:** | Jimmy Enrique Sánchez Portugal / Todos |
-| **Auditor:** | Startup **IoBuild** (Equipo de Aseguramiento de Calidad UX/UI) |
+| **Auditor:** | Startup **CcaritaTech** (Equipo de Aseguramiento de Calidad UX/UI) |
 | **Clientes:** | Segmento #1: Empresas Constructoras e Inmobiliarias (B2B) / Segmento #2: Propietarios y Residentes de Departamentos (B2C) |
 | **Site / App a evaluar:** | **IoBuild Landing Page** ([https://iobuild-iot.github.io/IoBuild-LandingPage/](https://iobuild-iot.github.io/IoBuild-LandingPage/)) e **IoBuild Web Application** ([https://iobuild-remix.arroz.dev/](https://iobuild-remix.arroz.dev/)) |
 
@@ -5394,7 +5394,7 @@ El video **About-the-Product** de **IoBuild** ha sido producido como una pieza a
 
 #### Enlaces de Acceso y Metadatos del Video About-the-Product
 - **Versión del entregable:** Versión Final — **TB2 (Sprint 3 / Semana 15)** (incluye demostración en vivo de los *Owner Control Boards*, el prototipo físico ESP32 vía MQTT/InfluxDB y testimonios de validación de ambos segmentos objetivo).
-- **Nombre de archivo estandarizado:** `upc-pre-202620-1asi0572-16518-iobuild-about-the-product-sprint-3.mp4`
+- **Nombre de archivo estandarizado:** `upc-pre-202620-1asi0572-16518-CcaritaTech-about-the-product-sprint-3.mp4`
 - **Duración total:** `02:45` (dentro del rango reglamentario de 1 a 3 minutos)
 - **Timing de inicio:** `00:00:00`
 - **URL en Microsoft Stream / Clipchamp:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202216827_upc_edu_pe/iobuild-about-the-product-sprint-3](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202216827_upc_edu_pe/iobuild-about-the-product-sprint-3) *(actualizar con el enlace final definitivo al subir el archivo `.mp4` de TB2)*
@@ -5438,7 +5438,7 @@ El desarrollo iterativo ejecutado a lo largo de los **Sprints 1, 2 y 3**, culmin
 
 ## Video About-the-Team.
 
-El video **About-the-Team (Versión Final — TB2, Semana 15)** documenta de manera transparente y estructurada el cierre del ciclo de vida completo de ingeniería ejecutado por los 7 integrantes de la startup **IoBuild** desde la Semana 1 hasta el *Release Review* de la Semana 15. El video tiene una duración consolidada de **12 minutos**, dividida en dos bloques claramente diferenciados:
+El video **About-the-Team (Versión Final — TB2, Semana 15)** documenta de manera transparente y estructurada el cierre del ciclo de vida completo de ingeniería ejecutado por los 7 integrantes de la startup **CcaritaTech** desde la Semana 1 hasta el *Release Review* de la Semana 15. El video tiene una duración consolidada de **12 minutos**, dividida en dos bloques claramente diferenciados:
 1. **Primeros 5 minutos (`00:00:00` a `00:05:00`):** Exposición grupal con locución en *voiceover* que resume la evolución integral del proyecto a lo largo de los Sprints 1, 2 y 3 (desde el descubrimiento Lean UX y DDD hasta la integración del prototipo físico ESP32 vía MQTT/InfluxDB y despliegue en Dokploy), la retrospectiva final del equipo, los retos técnicos superados y las lecciones aprendidas.
 2. **Siguientes 7 minutos (`00:05:00` a `00:12:00`, 1 minuto por cada integrante):** Testimonio individual ante cámara de cada uno de los 7 miembros del equipo describiendo sus contribuciones en los cuatro hitos (**AV1**, **TB1**, **AV2** y **TB2**), el logro concreto de los criterios del **ABET – EAC - Student Outcome 5** y las competencias profesionales adquiridas durante el curso.
 
@@ -5463,12 +5463,12 @@ El video **About-the-Team (Versión Final — TB2, Semana 15)** documenta de man
   <img src="assets/pedro.jpeg" width="110" alt="Pedro Guia" style="border-radius: 50%; margin: 4px;" />
   <img src="assets/Anyelo.jpg" width="110" alt="Anyelo Alejo" style="border-radius: 50%; margin: 4px;" />
   <img src="assets/janiel.jpeg" width="110" alt="Janiel Escalante" style="border-radius: 50%; margin: 4px;" />
-  <p><em>Figura 6.5.1: Integrantes del equipo de ingeniería de la startup IoBuild participantes en el video About-the-Team (Versión Final — TB2).</em></p>
+  <p><em>Figura 6.5.1: Integrantes del equipo de ingeniería de la startup CcaritaTech participantes en el video About-the-Team (Versión Final — TB2).</em></p>
 </div>
 
 #### Enlaces de Acceso y Metadatos del Video About-the-Team
 - **Versión del entregable:** Versión Final — **TB2 (Sprint 3 / Semana 15)**
-- **Nombre de archivo estandarizado:** `upc-pre-202620-1asi0572-16518-iobuild-about-the-team-sprint-3.mp4`
+- **Nombre de archivo estandarizado:** `upc-pre-202620-1asi0572-16518-CcaritaTech-about-the-team-sprint-3.mp4`
 - **Duración total:** `00:12:00` (`05:00` retrospectiva grupal + `07:00` intervenciones individuales de los 7 integrantes)
 - **URL en Microsoft Stream / Clipchamp:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202216827_upc_edu_pe/iobuild-about-the-team-sprint-3](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202216827_upc_edu_pe/iobuild-about-the-team-sprint-3) *(actualizar con el enlace final definitivo al subir el archivo `.mp4` de TB2)*
 - **URL en YouTube (incrustado en la Landing Page oficial):** *[INSERTAR URL FINAL DE YOUTUBE DE ABOUT-THE-TEAM TB2]*
@@ -5552,10 +5552,10 @@ Este anexo centraliza los enlaces de los videos oficiales de sustentación y ent
 | **AV2 — Video About-the-Product (Sprint 2)** | `upc-pre-202620-1asi0572-16518-iobuild-about-the-product-sprint-2.mp4` | [Ver en Stream / Clipchamp](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202216827_upc_edu_pe/iobuild-about-the-product-sprint-2) | *[Enlace YouTube AV2]* |
 | **AV2 — Video About-the-Team (Sprint 2)** | `upc-pre-202620-1asi0572-16518-iobuild-about-the-team-sprint-2.mp4` | [Ver en Stream / Clipchamp](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202216827_upc_edu_pe/iobuild-about-the-team-sprint-2) | *[INSERTAR URL YOUTUBE AV2]* |
 | **Exposición de Sustentación AV2 (Semana 12)** | `upc-pre-202620-1asi0572-16518-iobuild-expo-av2.mp4` | [Ver en Stream / Clipchamp](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202216827_upc_edu_pe/iobuild-exposition-av2) | *[INSERTAR URL YOUTUBE AV2]* |
-| **TB2 — Product Navigation Final (Sprint 3)** | `upc-pre-202620-1asi0572-16518-iobuild-productnavigation-sprint-3.mp4` | *[INSERTAR URL STREAM TB2]* | *[INSERTAR URL YOUTUBE TB2]* |
-| **TB2 — Video About-the-Product Final (Sprint 3)** | `upc-pre-202620-1asi0572-16518-iobuild-about-the-product-sprint-3.mp4` | *[INSERTAR URL STREAM TB2]* | *[INSERTAR URL YOUTUBE TB2]* |
-| **TB2 — Video About-the-Team Final (Sprint 3)** | `upc-pre-202620-1asi0572-16518-iobuild-about-the-team-sprint-3.mp4` | *[INSERTAR URL STREAM TB2]* | *[INSERTAR URL YOUTUBE TB2]* |
-| **Exposición de Sustentación Final TB2 (Semana 15)** | `upc-pre-202620-1asi0572-16518-iobuild-expo-tb2.mp4` | *[INSERTAR URL STREAM EXPOSICIÓN TB2]* | *[INSERTAR URL YOUTUBE EXPOSICIÓN TB2]* |
+| **TB2 — Product Navigation Final (Sprint 3)** | `upc-pre-202620-1asi0572-16518-CcaritaTech-productnavigation-sprint-3.mp4` | *[INSERTAR URL STREAM TB2]* | *[INSERTAR URL YOUTUBE TB2]* |
+| **TB2 — Video About-the-Product Final (Sprint 3)** | `upc-pre-202620-1asi0572-16518-CcaritaTech-about-the-product-sprint-3.mp4` | *[INSERTAR URL STREAM TB2]* | *[INSERTAR URL YOUTUBE TB2]* |
+| **TB2 — Video About-the-Team Final (Sprint 3)** | `upc-pre-202620-1asi0572-16518-CcaritaTech-about-the-team-sprint-3.mp4` | *[INSERTAR URL STREAM TB2]* | *[INSERTAR URL YOUTUBE TB2]* |
+| **Exposición de Sustentación Final TB2 (Semana 15)** | `upc-pre-202620-1asi0572-16518-CcaritaTech-expo-tb2.mp4` | *[INSERTAR URL STREAM EXPOSICIÓN TB2]* | *[INSERTAR URL YOUTUBE EXPOSICIÓN TB2]* |
 
 *Nota. Elaboración propia.*
 
